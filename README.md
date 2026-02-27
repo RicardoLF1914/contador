@@ -1,6 +1,6 @@
 # Contador
 
-Terceiro desafio do módulo D do curso de JavaScript do Curso em Vídeo
+Primeiro desafio do módulo E do curso de JavaScript do Curso em Vídeo
 
 ---
 
